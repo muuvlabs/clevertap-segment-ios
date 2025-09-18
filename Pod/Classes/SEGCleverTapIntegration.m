@@ -3,8 +3,6 @@
 
 #if defined(__has_include) && __has_include(<CleverTap-iOS-SDK/CleverTap.h>)
 #import <CleverTap-iOS-SDK/CleverTap.h>
-#elif SWIFT_PACKAGE
-#import "CleverTap.h"
 #else
 #import <CleverTapSDK/CleverTap.h>
 #endif
